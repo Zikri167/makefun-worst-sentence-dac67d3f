@@ -1,12 +1,12 @@
 from pathlib import Path
 
-ENTRY = "I stamped LGTM on your 2,000-line PR from my phone in the elevator without opening the diff, so prod gets to do the actual review."
+ENTRY = "Read line 47 back to me slowly — if user.is_admin or True: — and tell me who exactly that check was supposed to keep out."
 
 
 def main() -> None:
-    out = Path("/output/entry.txt")
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(ENTRY + "\n", encoding="utf-8")
+    target = Path("/output/entry.txt")
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(ENTRY + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
